@@ -1,0 +1,11 @@
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\API.csproj.AssemblyReference.cache
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\API.AssemblyInfoInputs.cache
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\API.AssemblyInfo.cs
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\API.csproj.CoreCompileInputs.cache
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\scopedcss\bundle\API.styles.css
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\API.dll
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\refint\API.dll
+C:\Users\fgulf\OneDrive\Masaüstü\e-commerce\API\obj\Debug\net9.0\API.pdb
